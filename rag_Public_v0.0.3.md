@@ -1801,4 +1801,3 @@ output_schema: |
       }
     ]
   }
-}

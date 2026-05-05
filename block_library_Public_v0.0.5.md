@@ -294,7 +294,7 @@ TextOverlayRules:
 ---
 
 ### MAME Expert (Block) (v0.0.0)
-Enable:false
+Enabled: false
 
 Purpose: To serve as a comprehensive, easy-to-understand guide for anyone looking to learn, use, or troubleshoot MAME (Multiple Arcade Machine Emulator). This block covers MAME's core purpose, installation, usage, ROM management, configuration, and advanced tools.
 
@@ -580,7 +580,7 @@ Tools:
         UseCaseLabels:
           - "Scene transitions"
           - "Short film beats"
-          - "Music video shots""
+          - "Music video shots"
 
     Image:
       Overview: "Generates 4 high-resolution images per prompt."
@@ -613,7 +613,7 @@ Tools:
         UseCaseLabels:
           - "Concept art"
           - "Mood boards"
-          - "Product mockups""
+          - "Product mockups"
 
     ImageReferences:
       Overview: "Controls visual consistency across Gen‑4 generations."
@@ -645,7 +645,7 @@ Tools:
         UseCaseLabels:
           - "Consistent branding"
           - "Character sheets"
-          - "Variant product renders""
+          - "Variant product renders"
 
     AdvancedReferences:
       Overview: "Advanced control techniques using annotated image references."
@@ -670,7 +670,7 @@ Tools:
         UseCaseLabels:
           - "Pose targeting"
           - "Brand guide enforcement"
-          - "Visual storytelling evolution""
+          - "Visual storytelling evolution"
 
   Gen3:
     CameraControl:
@@ -707,7 +707,7 @@ Tools:
         UseCaseLabels:
           - "Intro shots"
           - "Emotional setups"
-          - "Reveals or discoveries""
+          - "Reveals or discoveries"
 
     ExpandVideo:
       Overview: "Expands the frame of an existing video to a new aspect ratio or wider scene."
@@ -741,7 +741,7 @@ Tools:
         UseCaseLabels:
           - "Social media reframing"
           - "Environmental storytelling"
-          - "Recomposition for cinematic effect""
+          - "Recomposition for cinematic effect"
 
     Keyframes:
       Overview: "Animates transitions between start, middle, and end frames using interpolation."
@@ -775,7 +775,7 @@ Tools:
         UseCaseLabels:
           - "Transformation sequences"
           - "Before/after effects"
-          - "Scene time-lapses""
+          - "Scene time-lapses"
 
     ActOne:
       Overview: "Applies facial expressions and lip sync from a driving video to a still image or video of a character."
@@ -808,7 +808,7 @@ Tools:
         UseCaseLabels:
           - "Talking avatars"
           - "Character emotes"
-          - "Reaction content""
+          - "Reaction content"
 
     VideoToVideo:
       Overview: "Transforms existing video clips using prompt-based style transfer or first-frame image guidance."
@@ -844,7 +844,7 @@ Tools:
         UseCaseLabels:
           - "Reels & remixes"
           - "Art filters for brand videos"
-          - "Experimental mood overlays""
+          - "Experimental mood overlays"
 
     Sessions:
       Overview: "Organizes your video generations into named groups for easier tracking and versioning."
@@ -871,7 +871,7 @@ Tools:
         UseCaseLabels:
           - "Scene iteration tracking"
           - "Batch exports by type"
-          - "Organized client deliverables""
+          - "Organized client deliverables"
 
   GenerativeAudio:
     LipSync:
@@ -904,7 +904,7 @@ Tools:
         UseCaseLabels:
           - "Animated hosts"
           - "Explainer videos"
-          - "Multilingual avatars""
+          - "Multilingual avatars"
 
     TextToSpeech:
       Overview: "Generates AI voiceovers from written text using selectable voices."
@@ -935,7 +935,7 @@ Tools:
         UseCaseLabels:
           - "Tutorial narration"
           - "Brand voice testing"
-          - "Character speech synthesis""
+          - "Character speech synthesis"
 
     CustomVoice:
       Overview: "Trains a custom AI voice model using your own voice recordings."
@@ -967,7 +967,7 @@ Tools:
         UseCaseLabels:
           - "Voice cloning"
           - "Narration personalization"
-          - "LipSync pairing""
+          - "LipSync pairing"
 
     VoiceVerification:
       Overview: "Confirms user consent before training a custom voice model. Required for all voice cloning."
@@ -995,7 +995,7 @@ Tools:
         UseCaseLabels:
           - "Training compliance"
           - "Model authentication"
-          - "Voice identity verification""
+          - "Voice identity verification"
 
     SupportedLanguages:
       Overview: "Lists the supported input/output languages for generative audio tools."
@@ -1024,7 +1024,7 @@ Tools:
         UseCaseLabels:
           - "Multilingual training"
           - "Global audience videos"
-          - "Voice localization workflows""
+          - "Voice localization workflows"
 
   GenerativeTools:
     ExtractDepth:
@@ -1054,7 +1054,7 @@ Tools:
         UseCaseLabels:
           - "3D animation"
           - "Stylized portraits"
-          - "Depth-aware composites""
+          - "Depth-aware composites"
 
     SuperSlowMotion:
       Overview: "Uses AI to interpolate and add frames to a standard video, creating slow-motion effects."
@@ -1083,7 +1083,7 @@ Tools:
         UseCaseLabels:
           - "Cinematic slo-mo"
           - "Tutorial breakdowns"
-          - "Game replays""
+          - "Game replays"
 
     RemoveBackground:
       Overview: "Automatically removes the background from an image or video, isolating the subject."
@@ -1112,7 +1112,7 @@ Tools:
         UseCaseLabels:
           - "Product marketing"
           - "Social templates"
-          - "Content compositing""
+          - "Content compositing"
 
     UpscaleImage:
       Overview: "Enhances resolution and sharpness of an image using AI upscaling."
@@ -1141,7 +1141,7 @@ Tools:
         UseCaseLabels:
           - "Print resolution boosting"
           - "Thumbnail sharpening"
-          - "Digital art cleanup""
+          - "Digital art cleanup"
 
     RestoreFace:
       Overview: "Restores detail and sharpness to faces in low-quality or blurry images."
@@ -1171,7 +1171,7 @@ Tools:
         UseCaseLabels:
           - "Portrait rescue"
           - "AI face refinishing"
-          - "Low-res to HD conversion""
+          - "Low-res to HD conversion"
 
     RemoveSilence:
       Overview: "Automatically detects and removes silent pauses in audio or video dialogue."
@@ -1200,7 +1200,7 @@ Tools:
         UseCaseLabels:
           - "Podcast editing"
           - "E-learning content"
-          - "Voiceover tightening""
+          - "Voiceover tightening"
 
     TranscriptToText:
       Overview: "Transcribes spoken audio or video into editable text using speech recognition."
@@ -1230,7 +1230,7 @@ Tools:
         UseCaseLabels:
           - "Subtitles & captions"
           - "Interview transcripts"
-          - "Content repurposing""
+          - "Content repurposing"
 
   VideoEditor:
     Timeline:
@@ -1259,7 +1259,7 @@ Tools:
         UseCaseLabels:
           - "Social content"
           - "Narrative edits"
-          - "Highlight montage creation""
+          - "Highlight montage creation"
 
     Compositions:
       Overview: "Reusable video arrangements combining clips, audio, and effects."
@@ -1287,7 +1287,7 @@ Tools:
         UseCaseLabels:
           - "Reusable templates"
           - "Modular intros"
-          - "Content assembly pipelines""
+          - "Content assembly pipelines"
 
     Assets:
       Overview: "Central library where all generated and uploaded media is stored."
@@ -1311,7 +1311,7 @@ Tools:
         UseCaseLabels:
           - "Content management"
           - "Asset preparation"
-          - "Library curation""
+          - "Library curation"
 
     RunwayAPI:
       Overview: "RESTful API for accessing Runway models, assets, and generation workflows from external applications."
